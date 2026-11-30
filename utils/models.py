@@ -25,8 +25,8 @@ from langchain.chat_models import init_chat_model
 # model = init_chat_model("openai:gpt-4.1-mini")
 
 # Use Anthropic by default
-model = init_chat_model("anthropic:claude-haiku-4-5")
-
+import os
+model = init_chat_model(os.getenv("MODEL", "groq:llama-3.3-70b-versatile"))
 
 # ---- Azure OpenAI ---------------------------------------------------------
 # from langchain_openai import AzureChatOpenAI
